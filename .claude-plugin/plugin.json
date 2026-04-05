@@ -1,0 +1,12 @@
+{
+  "name": "industry-research-team",
+  "description": "5-agent research team that produces sell-side quality in-depth industry reports. Coordinator dispatches Background Researcher, Industry Tracker, Investment Analyst, and Report Designer in parallel to deliver structured research with valuation chains, scenario analysis, and peer comparisons.",
+  "version": "1.0.0",
+  "author": {
+    "name": "hahnsh0204"
+  },
+  "repository": "https://github.com/hahnsh0204-svg/industry-research-team",
+  "license": "MIT",
+  "keywords": ["research", "equity", "industry", "investment", "analysis", "valuation"],
+  "agents": "./agents/"
+}
