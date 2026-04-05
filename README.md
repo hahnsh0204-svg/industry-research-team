@@ -1,10 +1,10 @@
-# Industry Research Team Plugin for Claude Code
+# In-Depth Research Team Plugin for Claude Code
 
-A 5-agent research team that produces **sell-side quality in-depth industry reports** directly in your terminal.
+A 5-agent research team that produces **sell-side quality in-depth reports** directly in your terminal. Works for industries, companies, and themes.
 
 ## What It Does
 
-Give it an industry — it returns a structured research report with:
+Give it any subject — an industry, a company, or a theme — and it returns a structured research report with:
 - Value chain mapping with bottleneck identification
 - Global player landscape (US/EU/CN/JP/KR)
 - Key industry metrics and supply-demand dynamics
@@ -56,16 +56,36 @@ claude --plugin-dir ./industry-research-team
 
 ## Usage
 
-After installation, just ask Claude Code to research an industry:
+After installation, just ask Claude Code to research anything:
 
+### Industry Research
 ```
-반도체 산업 리서치해줘
+반도체 인뎁스
+```
+```
+기판산업 리서치해줘
 ```
 ```
 Energy sector deep dive
 ```
+
+### Company Research
 ```
-AI infrastructure industry research
+OCI홀딩스 인뎁스
+```
+```
+LX인터내셔널 deep dive
+```
+```
+NVDA 분석해줘
+```
+
+### Theme Research
+```
+HBM 밸류체인 리서치
+```
+```
+AI infrastructure deep dive
 ```
 
 ### Follow-Up Updates
@@ -73,22 +93,10 @@ AI infrastructure industry research
 반도체 팔로우업
 ```
 ```
-Semiconductor follow-up
+OCI홀딩스 업데이트
 ```
 
-## Supported Industries
-
-| Input | Sector ID |
-|-------|-----------|
-| Semiconductor, Memory, HBM, Foundry | `ai_semi` |
-| Energy, Power, Nuclear, Battery | `energy` |
-| Space, Defense, Shipbuilding | `defense` |
-| Robot, Humanoid | `robot` |
-| Biotech, Pharma | `bio` |
-| Commodities, Copper, Uranium | `commodity` |
-| Macro, Rates, FX | `macro` |
-
-You can research **any industry** — these are just pre-configured templates. The team adapts to whatever industry you specify.
+The team automatically detects whether your subject is an industry, company, or theme, and adapts the workflow accordingly.
 
 ## Output Quality
 
